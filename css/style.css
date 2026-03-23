@@ -1,0 +1,40 @@
+body {
+background-color: #313131;
+}
+
+h1 {
+color: rgb(255, 255, 255); /* cor do título */
+font-family: 'Arial', sans-serif; /* tipo da fonte */
+}
+p {
+color: rgb(255, 255, 255); /* cor do texto */
+font-size: 18px; /* tamanho da fonte */
+}
+
+.container {
+display: flex;
+justify-content: space-around;
+align-items: center;
+height: 100vh; /* altura total da tela */
+}
+.item {
+background-color: rgb(107, 28, 28);
+padding: 20px;
+border-radius: 5px;
+color: white;
+font-size: 20px;
+}
+
+.btn {
+background-color: rgb(107, 28, 28);
+color: white;
+padding: 15px 30px;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+transition: background-color 0.3s ease; /* transição suave */
+}
+.btn:hover {
+background-color: rgb(58, 17, 17); /* cor de fundo muda quando o mouse
+passa */
+}
